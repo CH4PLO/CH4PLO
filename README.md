@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.webp" width="100%" alt="Icaro de Jesus, software developer. Creator of ARKON, a film production system.">
-</p>
-
-<p align="center">
-  <img src="./assets/numbers.svg" width="100%" alt="On GitHub since 2023. 50k+ lines of Python. 400+ Python files. 1,048 automated tests.">
+  <img src="./assets/studio.svg" width="100%" alt="CH4PLO, software developer. A film timeline builds itself: 50k+ lines of Python in 400+ files, 1,048 automated tests, on GitHub since 2023, 35 of 35 shots exported.">
 </p>
 
 I design and build **ARKON**, a system that takes a story from script to finished film.
