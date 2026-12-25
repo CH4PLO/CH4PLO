@@ -1,47 +1,48 @@
-# Icaro de Jesus
+<p align="center">
+  <img src="./assets/banner.webp" width="100%" alt="A small cloud drifts over a fox cub alone in the desert. Icaro de Jesus: I build the tools I use to make animated films.">
+</p>
 
-### Independent software builder focused on creative technology and intelligent automation.
+I'm a developer and director from Brazil.
+I wanted to make animated films on my own laptop, so I built the studio first.
 
-I am a developer from Brazil interested in building products that connect software, audiovisual production and practical AI. I work independently, learn through execution and turn complex ideas into usable systems.
+<br>
 
-My approach is simple: understand the problem deeply, design the right workflow and deliver something that works.
+## FÔLEGO
 
-## 🎯 Areas of focus
-
-- Artificial intelligence applied to creative production
-- Voice, audio and audiovisual systems
-- Video editing and visual storytelling
-- Automation and developer tooling
-- Product design, experimentation and continuous improvement
-
-## 🚀 Selected work
-
-### ARKON
-
-ARKON is an individual project and an ongoing exploration into AI-assisted voice, video production and creative automation. It is where I test ideas, study new systems and build tools for a more efficient production workflow.
-
-[View the ARKON project page](https://moneyzenth-lang.github.io/arkon-public/)
-
-## 🧰 Technology
-
-`Python` · `JavaScript` · `TypeScript` · `HTML/CSS` · `FFmpeg` · `Git` · `GitHub Pages` · `AI workflows` · `Automation`
-
-## 📐 Principles
-
-### Build what matters.
-
-I do not build to fill a portfolio. I build to solve real problems, remove friction and turn ambitious ideas into working systems.
-
-### Let execution speak.
-
-A strong concept is only the beginning. The standard is clarity, reliability and the discipline to finish what was started.
-
-### Stay close to the work.
-
-Understand the architecture. Question the defaults. Keep improving until the result speaks for itself.
-
----
+*A small cloud leaves its flock to shade a lost fox cub.*
 
 <p align="center">
-  <i>Building useful systems for ambitious ideas.</i> ⚡
+  <img src="./assets/folego.webp" width="100%" alt="The fox cub opens its eyes in the shade, then looks up at the cloud.">
 </p>
+
+An animated short with no dialogue, made entirely in ARKON.
+
+**2 min 57 s · 35 shots · 1080p · coming soon**
+
+<br>
+
+## ARKON
+
+*The studio behind the film.*
+
+<p align="center">
+  <img src="./assets/arkon-editor.jpg" width="100%" alt="The ARKON editor exporting FÔLEGO, with preview, terminal, keyframes and a 35-shot timeline.">
+</p>
+
+It runs in the browser, on my own machine.
+
+| | |
+|---|---|
+| **Live scenes** | Every shot stays editable: camera, light and acting are keyframes, not finished clips. |
+| **Reviewer** | Finds black frames, audio peaks and static moments, with the exact timecode. |
+| **Brain** | Remembers what failed in one film so the next one starts smarter. |
+| **Export** | Renders the full timeline to 1080p without leaving the editor. |
+
+<br>
+
+## How I work
+
+I direct, I decide what stays, and I use AI agents as my crew.
+The story and the final call are mine.
+
+`Python` `JavaScript` `FFmpeg`
