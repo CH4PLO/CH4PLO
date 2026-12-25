@@ -1,48 +1,48 @@
 <p align="center">
-  <img src="./assets/banner.webp" width="100%" alt="A small cloud drifts over a fox cub alone in the desert. Icaro de Jesus: I build the tools I use to make animated films.">
+  <img src="./assets/banner.webp" width="100%" alt="Icaro de Jesus, software developer. Creator of ARKON, a film production system.">
 </p>
-
-I'm a developer and director from Brazil.
-I wanted to make animated films on my own laptop, so I built the studio first.
-
-<br>
-
-## FÔLEGO
-
-*A small cloud leaves its flock to shade a lost fox cub.*
 
 <p align="center">
-  <img src="./assets/folego.webp" width="100%" alt="The fox cub opens its eyes in the shade, then looks up at the cloud.">
+  <img src="./assets/numbers.svg" width="100%" alt="On GitHub since 2023. 50k+ lines of Python. 400+ Python files. 1,048 automated tests.">
 </p>
 
-An animated short with no dialogue, made entirely in ARKON.
-
-**2 min 57 s · 35 shots · 1080p · coming soon**
-
-<br>
+I design and build **ARKON**, a system that takes a story from script to finished film.
+It covers orchestration, voice, media, animation, review and publishing. I'm its only developer, working from Brazil.
 
 ## ARKON
 
-*The studio behind the film.*
-
 <p align="center">
-  <img src="./assets/arkon-editor.jpg" width="100%" alt="The ARKON editor exporting FÔLEGO, with preview, terminal, keyframes and a 35-shot timeline.">
+  <img src="./assets/architecture.svg" width="100%" alt="ARKON architecture. Direct: orchestrator, Telegram assistant, analytics. Produce: voice engine, media engine, asset engine. Animate: studio, reviewer, memory. Protect: approval gate, secrets, sandbox.">
 </p>
 
-It runs in the browser, on my own machine.
+**The studio, running in the browser on my own machine:**
 
-| | |
-|---|---|
-| **Live scenes** | Every shot stays editable: camera, light and acting are keyframes, not finished clips. |
-| **Reviewer** | Finds black frames, audio peaks and static moments, with the exact timecode. |
-| **Brain** | Remembers what failed in one film so the next one starts smarter. |
-| **Export** | Renders the full timeline to 1080p without leaving the editor. |
+<p align="center">
+  <img src="./assets/arkon-editor.jpg" width="100%" alt="The ARKON studio exporting a 35-shot film, with preview, terminal, keyframes and timeline.">
+</p>
 
-<br>
+**Engineering choices behind it**
 
-## How I work
+- **People approve, code enforces.** The publisher refuses any video without a recorded approval.
+- **Scenes stay alive.** Camera, light and acting are keyframes, so any shot can change after it is filmed.
+- **Checks leave evidence.** Narration is reviewed block by block, and anything suspicious goes to a person instead of being replaced silently.
+- **Work survives failure.** Jobs are typed, queued and can resume where they stopped.
+- **Local first.** Models and rendering run on my own machine whenever possible.
 
-I direct, I decide what stays, and I use AI agents as my crew.
-The story and the final call are mine.
+The source is private and in active development.
 
-`Python` `JavaScript` `FFmpeg`
+## Stack
+
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Languages: Python, JavaScript, HTML, CSS, SQL, Shell. Video and image: FFmpeg, NumPy, Pillow, keyframe animation. Applied AI: Whisper, Ollama, text to speech, AI agents. Engineering: Git, Linux, SQLite, Pytest, Playwright.">
+</p>
+
+## Made with ARKON
+
+**FÔLEGO**, an animated short: 2 min 57 s, 35 shots, no dialogue. Coming soon.
+
+<p align="center">
+  <img src="./assets/folego.webp" width="100%" alt="A fox cub opens its eyes in the shade of a small cloud, then looks up at it.">
+</p>
+
+I build with AI agents as part of the crew. Architecture, direction and the final call are mine.
