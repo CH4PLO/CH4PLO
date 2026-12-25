@@ -1,8 +1,14 @@
 <p align="center">
-  <a href="https://github.com/CH4PLO/arkon-showcase"><img src="https://raw.githubusercontent.com/CH4PLO/arkon-showcase/main/assets/profile.svg?v=3" width="100%" alt="CH4PLO, software developer and creator of ARKON, a system that takes a story from script to finished film. 403 Python files, 50k+ lines and 1,048 automated tests, drawn as a 3D city, with its pipeline, the film FÔLEGO and milestones."></a>
+  <img src="https://raw.githubusercontent.com/CH4PLO/arkon-showcase/main/assets/ch4plo.svg" width="100%" alt="CH4PLO. I build tools and tell stories with them. Software developer from Brazil, on GitHub since 2023. Whoever has a why to live can bear almost any how, Friedrich Nietzsche. My 403 files drawn as a 3D city, my first animated film FÔLEGO and my road so far.">
 </p>
 
-<h2 align="center">Built with</h2>
+## About me
+
+I'm a software developer from Brazil. I like building tools, telling stories and putting automation and AI to work.
+
+When something I need doesn't exist, I try to build it. I wanted to tell stories on film, so I made **[ARKON](https://github.com/CH4PLO/arkon-showcase)**, my own studio, and directed **FÔLEGO** in it. I work with AI agents as part of the crew, and the direction and the final call are mine.
+
+## What I work with
 
 <table align="center">
   <tr>
@@ -25,6 +31,6 @@
 
 <p align="center">Also Pytest, Pillow, Whisper, text to speech and AI agents.</p>
 
-<p align="center"><b><a href="https://github.com/CH4PLO/arkon-showcase">See the studio and the film →</a></b></p>
+## Let's build something
 
-ARKON is private and in active development. I build with AI agents as part of the crew. Architecture, direction and the final call are mine.
+I'm looking for people to build with. If you have a project where software meets a good story, [open an issue and tell me about it](https://github.com/CH4PLO/CH4PLO/issues/new).
